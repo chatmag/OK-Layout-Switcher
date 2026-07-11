@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>OK_LayoutSwitcher</AssemblyName>
+    <RootNamespace>LayoutSwitcher</RootNamespace>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <Version>2.1.0</Version>
+    <AssemblyVersion>2.1.0.0</AssemblyVersion>
+    <FileVersion>2.1.0.0</FileVersion>
+    <AssemblyTitle>OK Layout Switcher</AssemblyTitle>
+    <Description>Keyboard layout switcher. Works in Electron/Chromium apps (Claude, Teams, VS Code) and remote sessions (VMware Horizon, RDP).</Description>
+    <Authors>Yarovyi Serhii</Authors>
+    <Company>Yarovyi Serhii</Company>
+    <Copyright>© Yarovyi Serhii  chatmag@gmail.com</Copyright>
+    <Product>OK Layout Switcher</Product>
+    <NeutralLanguage>en-US</NeutralLanguage>
+  </PropertyGroup>
+</Project>
